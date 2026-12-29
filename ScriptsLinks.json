@@ -10,6 +10,7 @@
   "Animation Maker":"loadstring(game:HttpGet(\"https://raw.githubusercontent.com/GhostPlayer352/Test4/main/Animation%20Maker\"))()",
   "Auto Clicker":"loadstring(game:HttpGet(\"https://raw.githubusercontent.com/GhostPlayer352/Test4/refs/heads/main/Auto%20Clicker\"))()",
   "Auto Fling":"loadstring(game:HttpGet(\"https://raw.githubusercontent.com/GhostPlayer352/Test4/refs/heads/main/Auto%20Fling\"))()",
+  "Auto Equip Tool":"loadstring(game:HttpGet(\"https://github.com/GhostPlayer352/Test4/raw/refs/heads/main/Auto%20Equip%20Tool\"))()",
   "Auto Fling Player":"loadstring(game:HttpGet(\"https://raw.githubusercontent.com/GhostPlayer352/Test4/refs/heads/main/Auto%20Fling%20Player\"))()",
   "Auto Jump":"loadstring(game:HttpGet(\"https://github.com/GhostPlayer352/Test4/raw/refs/heads/main/Auto%20Jump\"))()",
   "Avatar Outfit Changer":"loadstring(game:HttpGet(\"https://raw.githubusercontent.com/GhostPlayer352/Test4/refs/heads/main/Auth\"))()Ioad(\"798d0bffa1239975b4740512fef38f6f\")",
