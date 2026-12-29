@@ -75,6 +75,7 @@
   "Hide Players":"loadstring(game:HttpGet(\"https://raw.githubusercontent.com/GhostPlayer352/Test4/refs/heads/main/Hide%20Players\"))()",
   "Hitbox Customizer v2":"loadstring(game:HttpGet(\"https://raw.githubusercontent.com/GhostPlayer352/Test4/refs/heads/main/HitBox%20Costumizer%20v2\"))()",
   "Hole":"loadstring(game:HttpGet(\"https://raw.githubusercontent.com/GhostPlayer352/Test4/refs/heads/main/Hole\"))()",
+  "Homework Lifting Simulator":"loadstring(game:HttpGet(\"https://raw.githubusercontent.com/GhostPlayer352/Test4/refs/heads/main/Home%20Work%20Lifting%20Simulator\"))()",
   "Invisible Gui":"loadstring(game:HttpGet(\"https://raw.githubusercontent.com/GhostPlayer352/Test4/refs/heads/main/Invisible%20Gui\"))()",
   "Invisible Mode":"loadstring(game:HttpGet(\"https://raw.githubusercontent.com/GhostPlayer352/Test4/refs/heads/main/Invisible%20Mode\"))()",
   "Jack Of Hearts":"loadstring(game:HttpGet(\"https://raw.githubusercontent.com/GhostPlayer352/Test4/refs/heads/main/Jack%20Of%20Hearts\"))()",
